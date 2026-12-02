@@ -1,0 +1,42 @@
+<!-- Commands
+********
+> git init
+
+> git config --global user.name "xxxxxx"
+
+> git config --global user.email "xxxxxxxxx"
+
+> git add .
+
+> git commit -m "repo ready"
+
+> git remote add origin xxxxxxxxxxxxxxx
+
+> git push -u origin main -->
+
+##########
+venv
+.env
+__pycache__
+node_modules
+Step 2.
+    create .gitignore file
+
+
+    > git add .
+    > git commit -m "gitignore file created"
+    > git push
+
+
+#############
+
+https://github.com/toolsknowledge/fastapi-pipeline.git
+
+GitHub push and pull the code 
+Docker - will run in all environments - it stores in DockerHub - all docker images - it contain (coding files, libs and other files)
+Jankin - is used to create pipline, Junkinfile is configuration files, 
+EC2 (virtual server)
+
+step 1
+Create gitHub repo
+  gitrepo URL : https://github.com/mudumba1/fastApi.git
