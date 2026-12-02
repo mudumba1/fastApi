@@ -40,3 +40,31 @@ EC2 (virtual server)
 step 1
 Create gitHub repo
   gitrepo URL : https://github.com/mudumba1/fastApi.git
+
+  ###
+  PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git init
+Initialized empty Git repository in C:/Users/ssmud/venv/Scripts/FASTAPI_PRSAMB/.git/
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git config --global user.name "mudumba1"
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git config --global user.email."ssmudumba@gmail.com"
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git add.
+git: 'add.' is not a git command. See 'git --help'.
+
+The most similar command is
+        add
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git add .
+warning: in the working copy of 'Dockerfile', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Jenkinsfile', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'main.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'requirements.txt', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> git commit -m "repo ready with coding files"
+[main (root-commit) 523f224] repo ready with coding files
+ 6 files changed, 421 insertions(+)
+ create mode 100644 Dockerfile
+ create mode 100644 Jenkinsfile
+ create mode 100644 README.md
+ create mode 100644 main.py
+ create mode 100644 note,txt
+ create mode 100644 requirements.txt
+PS C:\Users\ssmud\venv\Scripts\FASTAPI_PRSAMB> 
+####
